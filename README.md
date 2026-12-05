@@ -14,34 +14,23 @@
 
 
 
-<h2 align="center">My Journey of Open Source  👋</h2>
-
-
-
-
-<h3 align="center">AI Infra</h2>
-
-<div align="center">
-  <div>
-        <div><img alt="https://github.com/ray-project/ray/raw/master/doc/source/images/ray_header_logo.png" src="https://github.com/ray-project/ray/raw/master/doc/source/images/ray_header_logo.png" width="120" hight="40" style="visibility: visible;" /> <a href='https://github.com/ray-project/ray'>ray-project/ray</a> Contributor</div>
-</div>
-    <div><img alt="vLLM" src="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-light.png" width="70" hight="25" style="visibility: visible;"> <a href='https://github.com/vllm-project/vllm'>vllm-project/vllm</a> Contributor</div>
-</div>
+<h2 align="center">My Journey of Open Source 👋</h2>
 
 <h3 align="center">Data Infra</h2>
 
+<div align="center">
 
 <table align="center">
   <tr>
     <td>
       <div align="center">
   <div>
-    <div><img src="https://apache.org/logos/res/flink/flink-1_highres.png" width="51" height="21.18"  /> <a href='https://github.com/apache/flink'>Apache Flink</a> Committer</div>
+    <div><img src="https://apache.org/logos/res/flink/flink-1_highres.png" width="51" height="21.18"  /> <a href='https://github.com/apache/flink'>Apache Flink</a> PMC Member & Committer</div>
 </div>
     </td>
   </tr>
   <tr>
-    <td style=""><a href="https://cwiki.apache.org/confluence/display/FLINK/2.3+Release">As one of Release Managers for Apache Flink 2.3</a> </td>
+    <td style="">As one of Release Managers for Apache Flink 2.3 & 2.4</td>
   </tr>
   <tr>
     <td style=""><a href="https://asia.flink-forward.org/beijing-2023">Presented: Optimizing Flink Usability and Stability at Shopee on Flink Forward Asia 2023</a> </td>
@@ -88,9 +77,15 @@
     <td style=""><a href="https://github.com/apache/streampark/issues/2324">Proposal: Introduce yarn queue setting to manage the queue resource</a> </td>
   </tr>
 </table>
+</div>
 
+<h3 align="center">AI Infra</h2>
 
-
+<div align="center">
+    <div><a href='https://github.com/ray-project/ray'>Ray</a> contributor</div>
+    <div><a href='https://github.com/lance-format/lance'>Lance</a> contributor</div>
+    <div><a href='https://github.com/RL-Align/RL-Kernel'>RL-Kernel</a> contributor</div>
+</div>
 
 <h2></h2>
 
