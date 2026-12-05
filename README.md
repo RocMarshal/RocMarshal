@@ -87,19 +87,3 @@
     <div><a href='https://github.com/RL-Align/RL-Kernel'>RL-Kernel</a> contributor</div>
 </div>
 
-<h2></h2>
-
-<h2 align="center">Acknowledgements 🌹</h2>
-<div align="center">
-My sincere gratitude goes to the mentors and reviewers in the community for their support.
-</div>
-
-<h2></h2>
-
-<div id="github_stats" align="center">
-  <div>
-    <!-- <a><img src="https://streak-stats.demolab.com?user=RocMarshal&theme=github-light&mode=weekly" alt="GitHub Streak" /></a> -->
-    <a><img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RocMarshal&theme=github" /></a>
-  </div>
-</div>
-
