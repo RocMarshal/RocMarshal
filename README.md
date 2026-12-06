@@ -19,8 +19,8 @@
 <h3 align="center">AI Infra</h2>
 
 <div align="center">
-    <div><a href='https://github.com/ray-project/ray'>Ray</a> & <a href='https://github.com/lance-format/lance'>Lance</a> contributor</div>
     <div><a href='https://github.com/RL-Align/RL-Kernel'>RL-Kernel</a> contributor</div>
+    <div><a href='https://github.com/lance-format/lance'>Lance</a> and <a href='https://github.com/ray-project/ray'>Ray</a> contributor</div>
 </div>
 
 <h3 align="center">Data Infra</h2>
