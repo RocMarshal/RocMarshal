@@ -32,7 +32,7 @@
     <td>
       <div align="center">
   <div>
-    <div><img src="https://apache.org/logos/res/flink/flink-1_highres.png" width="51" height="21.18"  /> <a href='https://github.com/apache/flink'>Apache Flink</a> PMC Member & Committer</div>
+    <div><a href='https://github.com/apache/flink'>Apache Flink</a> PMC Member & Committer</div>
 </div>
     </td>
   </tr>
@@ -67,7 +67,7 @@
     <td>
       <div align="center">
   <div>
-    <div><img src="https://apache.org/logos/res/streampark/streampark_highres.png" width="90" height="21.18"  /> <a href='https://github.com/apache/streampark'>Apache StreamPark</a> Committer</div>
+    <div><a href='https://github.com/apache/streampark'>Apache StreamPark</a> Committer</div>
 </div>
     </td>
   </tr>
